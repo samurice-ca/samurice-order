@@ -42,7 +42,7 @@ const SAO4_STORES = new Set(["Zenya_vancouver"]);
 /**
  * ✅ ABURI 対象店舗コード
  */
-const ABURI_STORES = new Set(["ABURI_AMA", "ABURI_AMD" ,"ABURI_Minami_vancouver"]);
+const ABURI_STORES = new Set(["ABURI_AMA", "ABURI_AMD" ,"ABURI_Minami_vancouver", "ABURI_Miku_vancouver"]);
 
 /**
  * ✅ 商品カタログ（SKU=OdooのInternal Reference / default_code）
