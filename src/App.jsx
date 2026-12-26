@@ -100,6 +100,18 @@ const CATALOG = {
     moq: 1,
     qtyOptions: [1, 2, 3, 4, 5],
   },
+  ID135: {
+    sku: "ID135",
+    name: "Genmaicha Teabag box",
+    moq: 2,
+    qtyOptions: [2, 4, 6, 8],
+  },
+  ID140: {
+    sku: "ID140",
+    name: "Genmaicha Leaf box",
+    moq: 2,
+    qtyOptions: [2, 4, 6, 8],
+  },
 
   // HelloNori PB
   HNPB15: { sku: "HNPB15", name: "HNPB K-Rice 5kg", moq: 10, qtyOptions: [10, 15, 20, 25, 30, 40, 50, 60, 70, 80] },
@@ -121,7 +133,7 @@ const getVisibleSkus = (storeCode) => {
 
   // ✅ ABURI：通常店舗（基本）＋追加SKU
   if (ABURI_STORES.has(storeCode)) {
-    return ["ID120", "ID116" , "ID119", "ID147", "ID148", "ID104", "ID105", "ID22"];
+    return ["ID120", "ID116" , "ID119", "ID147", "ID148", "ID104", "ID105", "ID22", "ID135","ID140"];
   }
 
   // ✅ SAO4店舗：Zenyaのみ
