@@ -71,13 +71,13 @@ const CATALOG = {
     qtyOptions: [1, 2, 3],
    },
   ID19: {
-    sku: "ID19",
+    sku: "ID147",
     name: "K-Rice White 2kg Retail",
     moq: 5,
     qtyOptions: [5, 10, 15, 20, 25, 30],
   },
   ID16: {
-    sku: "ID16",
+    sku: "ID148",
     name: "K-Rice Brown 2kg Retail",
     moq: 5,
     qtyOptions: [5, 10, 15, 20, 25, 30],
@@ -105,12 +105,9 @@ const CATALOG = {
   HNPB15: { sku: "HNPB15", name: "HNPB K-Rice 5kg", moq: 10, qtyOptions: [10, 15, 20, 25, 30, 40, 50, 60, 70, 80] },
   HNPB13: { sku: "HNPB13", name: "HNPB Dried Seaweed", moq: 1, qtyOptions: [1, 2, 3] },
   HNPB69: { sku: "HNPB69", name: "HNPB Frozen Wasabi ", moq: 1, qtyOptions: [1, 2, 3, 4, 5] },
-  HNPB70: { sku: "HNPB70", name: "HNPB Hamachi Loin 10kg - Frozen", moq: 1, qtyOptions: [1, 2, 3, 4, 5] },
   HNPB23: { sku: "HNPB23", name: "Matcha 500g", moq: 10, qtyOptions: [10, 20, 30, 40] },
-  HNPB25: { sku: "HNPB25", name: "Sencha 1kg", moq: 5, qtyOptions: [5, 10, 15, 20] },
   HNPB66: { sku: "HNPB66", name: "Square Sushi Tray", moq: 1, qtyOptions: [1, 2, 3] },
-  HNPB65: { sku: "HNPB65", name: "Rectangle Sushi Tray", moq: 1, qtyOptions: [1, 2, 3] },
-  HNPB94: { sku: "HNPB94", name: "Blue Cloth (pack)", moq: 1, qtyOptions: [1, 2, 3] },
+  
 };
 
 /**
@@ -124,7 +121,7 @@ const getVisibleSkus = (storeCode) => {
 
   // ✅ ABURI：通常店舗（基本）＋追加SKU
   if (ABURI_STORES.has(storeCode)) {
-    return ["ID120", "ID116" , "ID119", "ID19", "ID16", "ID104", "ID105", "ID22"];
+    return ["ID120", "ID116" , "ID119", "ID147", "ID148", "ID104", "ID105", "ID22"];
   }
 
   // ✅ SAO4店舗：Zenyaのみ
