@@ -70,13 +70,13 @@ const CATALOG = {
     moq: 1,
     qtyOptions: [1, 2, 3],
    },
-  ID19: {
+  ID147: {
     sku: "ID147",
     name: "K-Rice White 2kg Retail",
     moq: 5,
     qtyOptions: [5, 10, 15, 20, 25, 30],
   },
-  ID16: {
+  ID148: {
     sku: "ID148",
     name: "K-Rice Brown 2kg Retail",
     moq: 5,
